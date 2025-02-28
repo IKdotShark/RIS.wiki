@@ -120,7 +120,7 @@ std_uniform = np.sqrt(var_uniform)  # Стандартное отклонени�
 
 График показывает, как вероятность поломки увеличивается или остаётся постоянной со временем.
 
-🛠 В коде:
+В коде:
 ```
 def failure_rate_uniform(t, a, b):
     return stats.uniform.pdf(t, loc=a, scale=b-a) / reliability_uniform(t, a, b)
